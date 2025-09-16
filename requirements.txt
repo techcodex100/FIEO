@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pdfplumber
+python-docx
+pydantic
+pytesseract
+pdf2image
+Pillow
+python-multipart
